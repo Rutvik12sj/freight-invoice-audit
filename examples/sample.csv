@@ -1,0 +1,7 @@
+shipment_id,carrier,quoted_cost,invoiced_cost,weight_lb,miles,accessorial_cost
+SHP-1001,North Line Freight,1200,1320,850,420,140
+SHP-1002,North Line Freight,950,965,620,310,0
+SHP-1003,South Route Logistics,1800,1710,1400,690,90
+SHP-1004,South Route Logistics,760,760,,240,
+SHP-1005,East Bridge Transport,2100,2415,1600,,315
+SHP-1002,East Bridge Transport,500,525,300,180,25
